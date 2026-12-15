@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mattylll.github.io/opf-2026-q4-15-office-mortgage-costs-deposits/sitemap.xml
